@@ -1,0 +1,142 @@
+/* CSS for Accordion Approach */
+.prompt-accordion-container {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  flex: 1;
+  overflow: hidden;
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md) var(--spacing-lg);
+  background-color: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.accordion-header h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.accordion-controls {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.accordion-list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.accordion-item {
+  border-bottom: 1px solid var(--border-color);
+  transition: all var(--transition-fast);
+}
+
+.accordion-item:last-child {
+  border-bottom: none;
+}
+
+.accordion-item.selected {
+  background-color: rgba(106, 72, 216, 0.05);
+  border-left: 4px solid var(--primary-color);
+}
+
+.accordion-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md) var(--spacing-lg);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.accordion-toggle:hover {
+  background-color: var(--bg-secondary);
+}
+
+.accordion-toggle-left {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  flex: 1;
+}
+
+.accordion-icon {
+  color: var(--primary-color);
+  font-size: 0.75rem;
+  width: 12px;
+  transition: transform var(--transition-fast);
+}
+
+.accordion-label {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.accordion-selected {
+  color: var(--success-color);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.accordion-toggle-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--spacing-xs);
+  max-width: 200px;
+}
+
+.accordion-timestamp {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.accordion-preview {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-align: right;
+  line-height: 1.3;
+}
+
+.accordion-content {
+  padding: var(--spacing-lg);
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+  animation: accordionSlideDown 0.3s ease-out;
+}
+
+@keyframes accordionSlideDown {
+  from {
+    opacity: 0;
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+    padding-top: var(--spacing-lg);
+    padding-bottom: var(--spacing-lg);
+  }
+}
+
+.accordion-text {
+  color: var(--text-primary);
+  line-height: 1.6;
+  font-size: 0.9rem;
+  margin-bottom: var(--spacing-md);
+  white-space: pre-wrap;
+}
+
+.accordion-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+}

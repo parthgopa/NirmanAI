@@ -1,0 +1,413 @@
+/* CAD Tools Styles */
+
+/* Primitive Shapes */
+.primitive-shapes {
+  margin-bottom: var(--spacing-md);
+}
+
+.shape-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-xs);
+}
+
+.shape-btn {
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: var(--spacing-xs);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.75rem;
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.shape-btn:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--primary-color);
+}
+
+.shape-btn.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+/* Dimension Display */
+.dimension-display {
+  margin-bottom: var(--spacing-md);
+}
+
+.dimension-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-xs) 0;
+  font-size: 0.8rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dimension-item:last-child {
+  border-bottom: none;
+}
+
+.dimension-item span:first-child {
+  color: var(--text-secondary);
+}
+
+.dimension-item span:last-child {
+  color: var(--text-primary);
+  font-weight: 500;
+  font-family: monospace;
+}
+
+/* Snap Indicator */
+.snap-indicator {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  pointer-events: none;
+}
+
+/* Layer Manager */
+.layer-manager {
+  margin-bottom: var(--spacing-md);
+}
+
+.layer-list {
+  max-height: 150px;
+  overflow-y: auto;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+.layer-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-xs);
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.8rem;
+}
+
+.layer-item:last-child {
+  border-bottom: none;
+}
+
+.layer-name {
+  flex: 1;
+  color: var(--text-primary);
+}
+
+.layer-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+}
+
+.layer-delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  padding: 2px;
+}
+
+.layer-delete-btn:hover {
+  color: var(--error-color);
+}
+
+.add-layer {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+.add-layer input {
+  flex: 1;
+  padding: var(--spacing-xs);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+}
+
+.add-layer button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: var(--spacing-xs);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+/* Cross Section Tool */
+.cross-section-tool {
+  margin-bottom: var(--spacing-md);
+}
+
+.plane-buttons {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+.plane-btn {
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: var(--spacing-xs);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.75rem;
+  transition: all var(--transition-fast);
+  flex: 1;
+}
+
+.plane-btn:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--primary-color);
+}
+
+.plane-btn.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+/* Animation Controls */
+.animation-controls {
+  margin-bottom: var(--spacing-md);
+}
+
+.animation-types {
+  display: flex;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-sm);
+}
+
+.anim-btn {
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: var(--spacing-xs);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all var(--transition-fast);
+  flex: 1;
+}
+
+.anim-btn:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--primary-color);
+}
+
+.anim-btn.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.animation-settings {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-sm);
+  font-size: 0.8rem;
+}
+
+.animation-settings label {
+  color: var(--text-secondary);
+  min-width: 40px;
+}
+
+.animation-settings input[type="range"] {
+  flex: 1;
+}
+
+.animation-settings span {
+  color: var(--text-primary);
+  min-width: 30px;
+  text-align: right;
+  font-family: monospace;
+}
+
+.play-btn {
+  width: 100%;
+  background-color: var(--success-color);
+  color: white;
+  border: none;
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+}
+
+.play-btn:hover {
+  background-color: var(--success-hover);
+  transform: translateY(-1px);
+}
+
+.play-btn.active {
+  background-color: var(--error-color);
+}
+
+/* Export Options */
+.export-options {
+  margin-bottom: var(--spacing-md);
+}
+
+.export-formats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-xs);
+}
+
+.export-btn {
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: var(--spacing-xs);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.75rem;
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.export-btn:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--primary-color);
+  transform: translateY(-1px);
+}
+
+/* History Controls */
+.history-controls {
+  margin-bottom: var(--spacing-md);
+}
+
+.history-buttons {
+  display: flex;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-sm);
+}
+
+.history-btn {
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: var(--spacing-xs);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.75rem;
+  transition: all var(--transition-fast);
+  flex: 1;
+}
+
+.history-btn:hover:not(.disabled) {
+  background-color: var(--bg-secondary);
+  border-color: var(--primary-color);
+}
+
+.history-btn.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.history-info {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-align: center;
+  padding: var(--spacing-xs);
+  background-color: var(--bg-tertiary);
+  border-radius: var(--radius-sm);
+}
+
+/* Lighting Controls */
+.lighting-controls {
+  margin-bottom: var(--spacing-md);
+}
+
+.light-control {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-sm);
+  font-size: 0.8rem;
+}
+
+.light-control label {
+  color: var(--text-secondary);
+  min-width: 60px;
+  font-size: 0.75rem;
+}
+
+.light-control input[type="range"] {
+  flex: 1;
+}
+
+.light-control span {
+  color: var(--text-primary);
+  min-width: 30px;
+  text-align: right;
+  font-family: monospace;
+  font-size: 0.75rem;
+}
+
+/* Common heading styles for all tools */
+.primitive-shapes h5,
+.dimension-display h5,
+.layer-manager h5,
+.cross-section-tool h5,
+.animation-controls h5,
+.export-options h5,
+.history-controls h5,
+.lighting-controls h5 {
+  margin: 0 0 var(--spacing-sm) 0;
+  color: var(--primary-color);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: var(--spacing-xs);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .shape-buttons,
+  .export-formats {
+    grid-template-columns: 1fr;
+  }
+  
+  .plane-buttons,
+  .animation-types,
+  .history-buttons {
+    flex-direction: column;
+  }
+  
+  .animation-settings {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .animation-settings label {
+    min-width: auto;
+  }
+}
